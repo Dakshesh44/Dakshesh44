@@ -1,21 +1,31 @@
 # Hi, I'm Dakshesh
 
-I'm a Computer Science and Business Systems student who enjoys building web apps and figuring out how to make them useful. I mostly work with Python and JavaScript, and I'm learning more about Java.
+I'm a Computer Science and Business Systems undergraduate focused on Java backend development. I enjoy building practical software and learning how to design reliable services.
 
-## Projects
+## Technical Skills
 
-### [HelixRisk — AI SDLC Control Plane](https://github.com/Dakshesh44/sdlc-risk-intelligence)
+Java · Spring Boot · REST APIs · SQL · SQLite · Python · JavaScript · React · FastAPI
 
-A React and FastAPI project workspace that brings risk analysis and phased planning into a broader software lifecycle: requirements, architecture, planning, development, verification, release, and operations. Human approval gates keep decisions under team control. It is an evolving prototype; AI currently assists with risk analysis and implementation planning, while code generation and deployment are not implemented.
-
-[Source code](https://github.com/Dakshesh44/sdlc-risk-intelligence) · [Try the live demo](https://helixrisk.vercel.app)
+## Featured Projects
 
 ### [Personal Space](https://github.com/Dakshesh44/personal-space)
 
-A local-first Windows organizer with a Flutter desktop app, Spring Boot API, and SQLite storage. It brings tasks, goals, events, notes, and projects into one private workspace.
+A local-first Windows organizer with a Flutter desktop app, Spring Boot API, and SQLite storage for tasks, goals, events, notes, and projects.
 
-PathFinder — [repository](https://github.com/Dakshesh44/PATHFINDER). A learning planner that suggests what to study next from a learner's activity and progress; still an early prototype.
+### [HelixRisk — AI SDLC Control Plane](https://github.com/Dakshesh44/sdlc-risk-intelligence)
 
-## Technologies
+A software lifecycle workspace prototype combining delivery risk analysis and phased planning with human approval gates. AI currently assists with analysis and planning; code generation and deployment are not implemented.
 
-Python · FastAPI · JavaScript · React · Vite · Java
+PathFinder — [repository](https://github.com/Dakshesh44/PATHFINDER). An early learning planner that suggests what to study next based on learner activity and progress.
+
+## Currently Learning
+
+Data Structures and Algorithms · Java backend development · Spring Boot
+
+## GitHub Statistics
+
+![GitHub statistics for Dakshesh44](https://github-readme-stats.vercel.app/api?username=Dakshesh44&show_icons=true&hide_title=true)
+
+## Contact
+
+[GitHub profile](https://github.com/Dakshesh44)
