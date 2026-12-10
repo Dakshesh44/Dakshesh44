@@ -24,7 +24,7 @@ Data Structures and Algorithms · Java backend development · Spring Boot
 
 ## GitHub Statistics
 
-![GitHub statistics for Dakshesh44](https://github-readme-stats.vercel.app/api?username=Dakshesh44&show_icons=true&hide_title=true)
+View my [current contribution graph and GitHub activity](https://github.com/Dakshesh44?tab=overview#year-link-2026).
 
 ## Contact
 
