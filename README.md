@@ -4,7 +4,7 @@ I'm a Computer Science and Business Systems undergraduate focused on Java backen
 
 ## Technical Skills
 
-Java · Spring Boot · REST APIs · SQL · SQLite · Python · JavaScript · React · FastAPI
+Java · Spring Boot · C++ · REST APIs · SQL · Python · React · FastAPI
 
 ## Featured Projects
 
